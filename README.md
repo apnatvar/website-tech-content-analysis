@@ -16,9 +16,10 @@ Inputs are either an existing local repository path or a public website URL. Pri
 
 The skill requires Node.js 22.19 or newer (the minimum declared by Lighthouse 13.4.1). Technical and combined audits also require Chrome/Chromium and the pinned Lighthouse package.
 
-From this directory:
+From the skill directory:
 
 ```powershell
+Set-Location .\website-quality-auditor
 npm install
 npm run check:tools -- --lighthouse
 ```
@@ -34,7 +35,7 @@ To install the skill for personal Codex discovery, copy `website-quality-auditor
 
 ```powershell
 $skillsRoot = if ($env:CODEX_HOME) { Join-Path $env:CODEX_HOME 'skills' } else { Join-Path $env:USERPROFILE '.codex\skills' }
-Copy-Item -Recurse -Force . $skillsRoot\website-quality-auditor
+Copy-Item -Recurse -Force .\website-quality-auditor $skillsRoot\website-quality-auditor
 ```
 
 Package installation, Chrome launch, a local preview server, and outbound target access can be blocked by a sandbox. Grant the narrowly required approval or run the documented command in an unrestricted terminal. The skill never substitutes estimated Lighthouse scores when a dependency is unavailable.

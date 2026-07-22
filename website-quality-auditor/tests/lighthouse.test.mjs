@@ -4,7 +4,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createRequire } from 'node:module';
 import { readFile } from 'node:fs/promises';
-import { calculateMedianLighthouse, classifyLighthouseAudit, findingsFromLighthouse, generateLighthouseInvocation, median } from '../scripts/lib/lighthouse.mjs';
+import { calculateMedianLighthouse, classifyLighthouseAudit, findingsFromLighthouse, generateLighthouseInvocation, lighthouseArtifactSlug, median } from '../scripts/lib/lighthouse.mjs';
 
 const testsRoot = path.dirname(fileURLToPath(import.meta.url));
 const skillRoot = path.dirname(testsRoot);
@@ -55,6 +55,12 @@ test('standard Lighthouse command records exact config and categories', () => {
   assert.ok(invocation.args.some((item) => item === '--only-categories=performance,accessibility,best-practices,seo'));
   assert.ok(invocation.args.some((item) => item.includes('lighthouse.config.cjs')));
   assert.ok(invocation.args.includes('--output=json'));
+});
+
+test('Lighthouse artifact names are stable across ephemeral local ports', () => {
+  assert.equal(lighthouseArtifactSlug('http://127.0.0.1:4173/contact'), '127-0-0-1-contact');
+  assert.equal(lighthouseArtifactSlug('http://127.0.0.1:64948/contact'), '127-0-0-1-contact');
+  assert.equal(lighthouseArtifactSlug('http://127.0.0.1:4173/'), '127-0-0-1-homepage');
 });
 
 test('standard throttling configuration matches recorded baseline', async () => {

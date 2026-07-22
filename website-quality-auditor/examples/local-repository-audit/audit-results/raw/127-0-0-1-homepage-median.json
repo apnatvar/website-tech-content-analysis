@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "url": "http://127.0.0.1:64948/",
-  "requestedUrl": "http://127.0.0.1:64948/",
+  "url": "http://127.0.0.1:65239/",
+  "requestedUrl": "http://127.0.0.1:65239/",
   "runs": 3,
   "aggregation": "median",
   "categories": {
@@ -44,16 +44,16 @@
       "title": "First Contentful Paint",
       "description": "First Contentful Paint marks the time at which the first text or image is painted. [Learn more about the First Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/first-contentful-paint/).",
       "score": 1,
-      "numericValue": 637.8649,
+      "numericValue": 659.84275,
       "numericUnit": "millisecond",
-      "displayValue": "0.6 s",
+      "displayValue": "0.7 s",
       "measurementClass": "variable performance"
     },
     "largest-contentful-paint": {
       "title": "Largest Contentful Paint",
       "description": "Largest Contentful Paint marks the time at which the largest text or image is painted. [Learn more about the Largest Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint/)",
       "score": 1,
-      "numericValue": 902.5718999999999,
+      "numericValue": 901.9095,
       "numericUnit": "millisecond",
       "displayValue": "0.9 s",
       "measurementClass": "variable performance"
@@ -62,9 +62,9 @@
       "title": "Speed Index",
       "description": "Speed Index shows how quickly the contents of a page are visibly populated. [Learn more about the Speed Index metric](https://developer.chrome.com/docs/lighthouse/performance/speed-index/).",
       "score": 1,
-      "numericValue": 637.8649,
+      "numericValue": 659.84275,
       "numericUnit": "millisecond",
-      "displayValue": "0.6 s",
+      "displayValue": "0.7 s",
       "measurementClass": "variable performance"
     },
     "screenshot-thumbnails": {
@@ -98,9 +98,9 @@
       "title": "Max Potential First Input Delay",
       "description": "The maximum potential First Input Delay that your users could experience is the duration of the longest task. [Learn more about the Maximum Potential First Input Delay metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-max-potential-fid/).",
       "score": 1,
-      "numericValue": 16,
+      "numericValue": 57,
       "numericUnit": "millisecond",
-      "displayValue": "20 ms",
+      "displayValue": "60 ms",
       "measurementClass": "relatively stable"
     },
     "cumulative-layout-shift": {
@@ -125,16 +125,16 @@
       "title": "Initial server response time was short",
       "description": "Keep the server response time for the main document short because all other requests depend on it. [Learn more about the Time to First Byte metric](https://developer.chrome.com/docs/lighthouse/performance/time-to-first-byte/).",
       "score": 1,
-      "numericValue": 2,
+      "numericValue": 6,
       "numericUnit": "millisecond",
-      "displayValue": "Root document took 0 ms",
+      "displayValue": "Root document took 10 ms",
       "measurementClass": "environment-dependent"
     },
     "interactive": {
       "title": "Time to Interactive",
       "description": "Time to Interactive is the amount of time it takes for the page to become fully interactive. [Learn more about the Time to Interactive metric](https://developer.chrome.com/docs/lighthouse/performance/interactive/).",
       "score": 1,
-      "numericValue": 902.5718999999999,
+      "numericValue": 901.9095,
       "numericUnit": "millisecond",
       "displayValue": "0.9 s",
       "measurementClass": "variable performance"
@@ -188,16 +188,16 @@
       "title": "Minimizes main-thread work",
       "description": "Consider reducing the time spent parsing, compiling and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to minimize main-thread work](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown/)",
       "score": 1,
-      "numericValue": 149.948,
+      "numericValue": 224.22400000000002,
       "numericUnit": "millisecond",
-      "displayValue": "0.1 s",
+      "displayValue": "0.2 s",
       "measurementClass": "relatively stable"
     },
     "bootup-time": {
       "title": "JavaScript execution time",
       "description": "Consider reducing the time spent parsing, compiling, and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to reduce Javascript execution time](https://developer.chrome.com/docs/lighthouse/performance/bootup-time/).",
       "score": 1,
-      "numericValue": 5.492000000000001,
+      "numericValue": 8.828000000000001,
       "numericUnit": "millisecond",
       "displayValue": "0.0 s",
       "measurementClass": "relatively stable"
@@ -224,7 +224,7 @@
       "title": "Network Round Trip Times",
       "description": "Network round trip times (RTT) have a large impact on performance. If the RTT to an origin is high, it's an indication that servers closer to the user could improve performance. [Learn more about the Round Trip Time](https://hpbn.co/primer-on-latency-and-bandwidth/).",
       "score": 1,
-      "numericValue": 0.10409999999999998,
+      "numericValue": 0.18525,
       "numericUnit": "millisecond",
       "displayValue": "0 ms",
       "measurementClass": "environment-dependent"
@@ -233,7 +233,7 @@
       "title": "Server Backend Latencies",
       "description": "Server latencies can impact web performance. If the server latency of an origin is high, it's an indication the server is overloaded or has poor backend performance. [Learn more about server response time](https://hpbn.co/primer-on-web-performance/#analyzing-the-resource-waterfall).",
       "score": 1,
-      "numericValue": 1.28595,
+      "numericValue": 0.9547500000000002,
       "numericUnit": "millisecond",
       "displayValue": "0 ms",
       "measurementClass": "environment-dependent"
@@ -251,7 +251,7 @@
       "title": "Metrics",
       "description": "Collects all available metrics.",
       "score": 1,
-      "numericValue": 903,
+      "numericValue": 902,
       "numericUnit": "millisecond",
       "displayValue": null,
       "measurementClass": "relatively stable"
@@ -263,6 +263,15 @@
       "numericValue": null,
       "numericUnit": null,
       "displayValue": null,
+      "measurementClass": "relatively stable"
+    },
+    "long-tasks": {
+      "title": "Avoid long main-thread tasks",
+      "description": "Lists the longest tasks on the main thread, useful for identifying worst contributors to input delay. [Learn how to avoid long main-thread tasks](https://web.dev/articles/optimize-long-tasks)",
+      "score": 1,
+      "numericValue": null,
+      "numericUnit": null,
+      "displayValue": "1 long task found",
       "measurementClass": "relatively stable"
     },
     "unsized-images": {
@@ -739,7 +748,7 @@
     "chromeVersion": "150.0.0.0",
     "nodeVersion": "24.14.0",
     "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/150.0.0.0 Safari/537.36",
-    "benchmarkIndexMedian": 2532
+    "benchmarkIndexMedian": 2181
   },
   "configuration": {
     "formFactor": "mobile",
@@ -774,8 +783,8 @@
   ],
   "variabilityNote": "Standardized simulated throttling improves comparability but does not make performance measurements deterministic. Use field data for real-user Core Web Vitals.",
   "runtimeWarnings": [
-    "Run 1 produced a valid LHR but Chrome temporary-profile cleanup reported: Lighthouse exited 1: Runtime error encountered: EPERM, Permission denied: \\\\?\\C:\\Users\\apnat\\Desktop\\softwares\\website-analysis-skill\\skills\\website-quality-auditor\\examples\\local-repository-audit\\audit-results\\.lighthouse-tmp\\lighthouse.66379167 '\\\\?\\C:\\Users\\apnat\\Desktop\\softwares\\website-analysis-skill\\skills\\website-quality-auditor\\examples\\local-repository-audit\\audit-results\\.lighthouse-tmp\\lighthouse.66379167'",
-    "Run 2 produced a valid LHR but Chrome temporary-profile cleanup reported: Lighthouse exited 1: Runtime error encountered: EPERM, Permission denied: \\\\?\\C:\\Users\\apnat\\Desktop\\softwares\\website-analysis-skill\\skills\\website-quality-auditor\\examples\\local-repository-audit\\audit-results\\.lighthouse-tmp\\lighthouse.55392264 '\\\\?\\C:\\Users\\apnat\\Desktop\\softwares\\website-analysis-skill\\skills\\website-quality-auditor\\examples\\local-repository-audit\\audit-results\\.lighthouse-tmp\\lighthouse.55392264'",
-    "Run 3 produced a valid LHR but Chrome temporary-profile cleanup reported: Lighthouse exited 1: Runtime error encountered: EPERM, Permission denied: \\\\?\\C:\\Users\\apnat\\Desktop\\softwares\\website-analysis-skill\\skills\\website-quality-auditor\\examples\\local-repository-audit\\audit-results\\.lighthouse-tmp\\lighthouse.90468871 '\\\\?\\C:\\Users\\apnat\\Desktop\\softwares\\website-analysis-skill\\skills\\website-quality-auditor\\examples\\local-repository-audit\\audit-results\\.lighthouse-tmp\\lighthouse.90468871'"
+    "Run 1 produced a valid LHR but Chrome temporary-profile cleanup reported: Lighthouse exited 1: Runtime error encountered: EPERM, Permission denied: \\\\?\\C:\\Users\\apnat\\Desktop\\softwares\\website-analysis-skill\\website-quality-auditor\\examples\\local-repository-audit\\audit-results\\.lighthouse-tmp\\lighthouse.15022135 '\\\\?\\C:\\Users\\apnat\\Desktop\\softwares\\website-analysis-skill\\website-quality-auditor\\examples\\local-repository-audit\\audit-results\\.lighthouse-tmp\\lighthouse.15022135'",
+    "Run 2 produced a valid LHR but Chrome temporary-profile cleanup reported: Lighthouse exited 1: Runtime error encountered: EPERM, Permission denied: \\\\?\\C:\\Users\\apnat\\Desktop\\softwares\\website-analysis-skill\\website-quality-auditor\\examples\\local-repository-audit\\audit-results\\.lighthouse-tmp\\lighthouse.27299258 '\\\\?\\C:\\Users\\apnat\\Desktop\\softwares\\website-analysis-skill\\website-quality-auditor\\examples\\local-repository-audit\\audit-results\\.lighthouse-tmp\\lighthouse.27299258'",
+    "Run 3 produced a valid LHR but Chrome temporary-profile cleanup reported: Lighthouse exited 1: Runtime error encountered: EPERM, Permission denied: \\\\?\\C:\\Users\\apnat\\Desktop\\softwares\\website-analysis-skill\\website-quality-auditor\\examples\\local-repository-audit\\audit-results\\.lighthouse-tmp\\lighthouse.19667391 '\\\\?\\C:\\Users\\apnat\\Desktop\\softwares\\website-analysis-skill\\website-quality-auditor\\examples\\local-repository-audit\\audit-results\\.lighthouse-tmp\\lighthouse.19667391'"
   ]
 }

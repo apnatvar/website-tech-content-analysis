@@ -1,7 +1,7 @@
 {
   "mode": "combined",
   "inputType": "local",
-  "input": "C:\\Users\\apnat\\Desktop\\softwares\\website-analysis-skill\\skills\\website-quality-auditor\\tests\\fixtures\\local-site",
+  "input": "C:\\Users\\apnat\\Desktop\\softwares\\website-analysis-skill\\website-quality-auditor\\tests\\fixtures\\local-site",
   "outputFormat": "html",
   "selectedPages": [
     "/",
@@ -9,7 +9,7 @@
     "/contact"
   ],
   "approveDefaultPages": false,
-  "baseUrl": "http://127.0.0.1:64948",
+  "baseUrl": "http://127.0.0.1:65239",
   "lighthouse": true,
   "buildMode": "fictional static fixture served by the example runner",
   "lighthouseBaseline": {

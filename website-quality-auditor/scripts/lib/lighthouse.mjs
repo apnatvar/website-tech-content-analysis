@@ -107,6 +107,14 @@ export function generateLighthouseInvocation({ skillRoot, url, outputPath, chrom
   };
 }
 
+export function lighthouseArtifactSlug(url) {
+  const parsedUrl = new URL(url);
+  const pageLabel = parsedUrl.pathname === '/'
+    ? `${parsedUrl.hostname}-homepage`
+    : `${parsedUrl.hostname}-${parsedUrl.pathname}`;
+  return safeSlug(pageLabel);
+}
+
 function runProcess(command, args, options = {}) {
   return new Promise((resolve, reject) => {
     const child = spawn(command, args, { cwd: options.cwd, env: { ...process.env, ...options.env }, windowsHide: true, stdio: ['ignore', 'pipe', 'pipe'] });
@@ -138,7 +146,7 @@ export async function runLighthouseForUrl(options) {
   const temporaryRoot = path.join(resolvedOutputRoot, '.lighthouse-tmp');
   if (!temporaryRoot.startsWith(`${resolvedOutputRoot}${path.sep}`)) throw new Error('Refusing an unsafe Lighthouse temporary path.');
   await ensureDirectory(temporaryRoot);
-  const slug = safeSlug(new URL(url).pathname === '/' ? `${new URL(url).hostname}-homepage` : new URL(url).href);
+  const slug = lighthouseArtifactSlug(url);
   const configPath = path.join(skillRoot, 'config', 'lighthouse.config.cjs');
   const rawResultPaths = [];
   const results = [];

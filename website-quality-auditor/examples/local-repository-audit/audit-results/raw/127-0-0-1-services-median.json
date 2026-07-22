@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
-  "url": "http://127.0.0.1:64664/contact",
-  "requestedUrl": "http://127.0.0.1:64664/contact",
+  "url": "http://127.0.0.1:65239/services",
+  "requestedUrl": "http://127.0.0.1:65239/services",
   "runs": 3,
   "aggregation": "median",
   "categories": {
@@ -13,8 +13,8 @@
     },
     "accessibility": {
       "title": "Accessibility",
-      "score": 1,
-      "scorePercent": 100,
+      "score": 0.91,
+      "scorePercent": 91,
       "measurementClass": "relatively stable"
     },
     "best-practices": {
@@ -44,16 +44,16 @@
       "title": "First Contentful Paint",
       "description": "First Contentful Paint marks the time at which the first text or image is painted. [Learn more about the First Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/first-contentful-paint/).",
       "score": 1,
-      "numericValue": 630.83965,
+      "numericValue": 653.3249,
       "numericUnit": "millisecond",
-      "displayValue": "0.6 s",
+      "displayValue": "0.7 s",
       "measurementClass": "variable performance"
     },
     "largest-contentful-paint": {
       "title": "Largest Contentful Paint",
       "description": "Largest Contentful Paint marks the time at which the largest text or image is painted. [Learn more about the Largest Contentful Paint metric](https://developer.chrome.com/docs/lighthouse/performance/lighthouse-largest-contentful-paint/)",
       "score": 1,
-      "numericValue": 751.3411000000001,
+      "numericValue": 752.463,
       "numericUnit": "millisecond",
       "displayValue": "0.8 s",
       "measurementClass": "variable performance"
@@ -62,9 +62,9 @@
       "title": "Speed Index",
       "description": "Speed Index shows how quickly the contents of a page are visibly populated. [Learn more about the Speed Index metric](https://developer.chrome.com/docs/lighthouse/performance/speed-index/).",
       "score": 1,
-      "numericValue": 630.83965,
+      "numericValue": 653.3249,
       "numericUnit": "millisecond",
-      "displayValue": "0.6 s",
+      "displayValue": "0.7 s",
       "measurementClass": "variable performance"
     },
     "screenshot-thumbnails": {
@@ -125,7 +125,7 @@
       "title": "Initial server response time was short",
       "description": "Keep the server response time for the main document short because all other requests depend on it. [Learn more about the Time to First Byte metric](https://developer.chrome.com/docs/lighthouse/performance/time-to-first-byte/).",
       "score": 1,
-      "numericValue": 1,
+      "numericValue": 2,
       "numericUnit": "millisecond",
       "displayValue": "Root document took 0 ms",
       "measurementClass": "environment-dependent"
@@ -134,7 +134,7 @@
       "title": "Time to Interactive",
       "description": "Time to Interactive is the amount of time it takes for the page to become fully interactive. [Learn more about the Time to Interactive metric](https://developer.chrome.com/docs/lighthouse/performance/interactive/).",
       "score": 1,
-      "numericValue": 751.3411000000001,
+      "numericValue": 752.463,
       "numericUnit": "millisecond",
       "displayValue": "0.8 s",
       "measurementClass": "variable performance"
@@ -188,16 +188,16 @@
       "title": "Minimizes main-thread work",
       "description": "Consider reducing the time spent parsing, compiling and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to minimize main-thread work](https://developer.chrome.com/docs/lighthouse/performance/mainthread-work-breakdown/)",
       "score": 1,
-      "numericValue": 110.96000000000002,
+      "numericValue": 187.632,
       "numericUnit": "millisecond",
-      "displayValue": "0.1 s",
+      "displayValue": "0.2 s",
       "measurementClass": "relatively stable"
     },
     "bootup-time": {
       "title": "JavaScript execution time",
       "description": "Consider reducing the time spent parsing, compiling, and executing JS. You may find delivering smaller JS payloads helps with this. [Learn how to reduce Javascript execution time](https://developer.chrome.com/docs/lighthouse/performance/bootup-time/).",
       "score": 1,
-      "numericValue": 2.8080000000000003,
+      "numericValue": 7.68,
       "numericUnit": "millisecond",
       "displayValue": "0.0 s",
       "measurementClass": "relatively stable"
@@ -224,7 +224,7 @@
       "title": "Network Round Trip Times",
       "description": "Network round trip times (RTT) have a large impact on performance. If the RTT to an origin is high, it's an indication that servers closer to the user could improve performance. [Learn more about the Round Trip Time](https://hpbn.co/primer-on-latency-and-bandwidth/).",
       "score": 1,
-      "numericValue": 0.10934999999999999,
+      "numericValue": 0.1371,
       "numericUnit": "millisecond",
       "displayValue": "0 ms",
       "measurementClass": "environment-dependent"
@@ -233,7 +233,7 @@
       "title": "Server Backend Latencies",
       "description": "Server latencies can impact web performance. If the server latency of an origin is high, it's an indication the server is overloaded or has poor backend performance. [Learn more about server response time](https://hpbn.co/primer-on-web-performance/#analyzing-the-resource-waterfall).",
       "score": 1,
-      "numericValue": 0.6705500000000002,
+      "numericValue": 1.2315000000000003,
       "numericUnit": "millisecond",
       "displayValue": "0 ms",
       "measurementClass": "environment-dependent"
@@ -251,7 +251,7 @@
       "title": "Metrics",
       "description": "Collects all available metrics.",
       "score": 1,
-      "numericValue": 751,
+      "numericValue": 752,
       "numericUnit": "millisecond",
       "displayValue": null,
       "measurementClass": "relatively stable"
@@ -263,6 +263,15 @@
       "numericValue": null,
       "numericUnit": null,
       "displayValue": null,
+      "measurementClass": "relatively stable"
+    },
+    "long-tasks": {
+      "title": "Avoid long main-thread tasks",
+      "description": "Lists the longest tasks on the main thread, useful for identifying worst contributors to input delay. [Learn how to avoid long main-thread tasks](https://web.dev/articles/optimize-long-tasks)",
+      "score": 1,
+      "numericValue": null,
+      "numericUnit": null,
+      "displayValue": "1 long task found",
       "measurementClass": "relatively stable"
     },
     "unsized-images": {
@@ -346,15 +355,6 @@
       "displayValue": null,
       "measurementClass": "relatively stable"
     },
-    "button-name": {
-      "title": "Buttons have an accessible name",
-      "description": "When a button doesn't have an accessible name, screen readers announce it as \"button\", making it unusable for users who rely on screen readers. [Learn how to make buttons more accessible](https://dequeuniversity.com/rules/axe/4.12/button-name).",
-      "score": 1,
-      "numericValue": null,
-      "numericUnit": null,
-      "displayValue": null,
-      "measurementClass": "relatively stable"
-    },
     "color-contrast": {
       "title": "Background and foreground colors have a sufficient contrast ratio",
       "description": "Low-contrast text is difficult or impossible for many users to read. [Learn how to provide sufficient color contrast](https://dequeuniversity.com/rules/axe/4.12/color-contrast).",
@@ -400,18 +400,36 @@
       "displayValue": null,
       "measurementClass": "relatively stable"
     },
-    "label": {
-      "title": "Form elements have associated labels",
-      "description": "Labels ensure that form controls are announced properly by assistive technologies, like screen readers. [Learn more about form element labels](https://dequeuniversity.com/rules/axe/4.12/label).",
+    "landmark-one-main": {
+      "title": "Document has a main landmark.",
+      "description": "One main landmark helps screen reader users navigate a web page. [Learn more about landmarks](https://dequeuniversity.com/rules/axe/4.12/landmark-one-main).",
       "score": 1,
       "numericValue": null,
       "numericUnit": null,
       "displayValue": null,
       "measurementClass": "relatively stable"
     },
-    "landmark-one-main": {
-      "title": "Document has a main landmark.",
-      "description": "One main landmark helps screen reader users navigate a web page. [Learn more about landmarks](https://dequeuniversity.com/rules/axe/4.12/landmark-one-main).",
+    "link-name": {
+      "title": "Links have a discernible name",
+      "description": "Link text (and alternate text for images, when used as links) that is discernible, unique, and focusable improves the navigation experience for screen reader users. [Learn how to make links accessible](https://dequeuniversity.com/rules/axe/4.12/link-name).",
+      "score": 1,
+      "numericValue": null,
+      "numericUnit": null,
+      "displayValue": null,
+      "measurementClass": "relatively stable"
+    },
+    "list": {
+      "title": "Lists contain only `<li>` elements and script supporting elements (`<script>` and `<template>`).",
+      "description": "Screen readers have a specific way of announcing lists. Ensuring proper list structure aids screen reader output. [Learn more about proper list structure](https://dequeuniversity.com/rules/axe/4.12/list).",
+      "score": 1,
+      "numericValue": null,
+      "numericUnit": null,
+      "displayValue": null,
+      "measurementClass": "relatively stable"
+    },
+    "listitem": {
+      "title": "List items (`<li>`) are contained within `<ul>`, `<ol>` or `<menu>` parent elements",
+      "description": "Screen readers require list items (`<li>`) to be contained within a parent `<ul>`, `<ol>` or `<menu>` to be announced properly. [Learn more about proper list structure](https://dequeuniversity.com/rules/axe/4.12/listitem).",
       "score": 1,
       "numericValue": null,
       "numericUnit": null,
@@ -427,11 +445,20 @@
       "displayValue": null,
       "measurementClass": "deterministic"
     },
+    "target-size": {
+      "title": "Touch targets do not have sufficient size or spacing.",
+      "description": "Touch targets with sufficient size and spacing help users who may have difficulty targeting small controls to activate the targets. [Learn more about touch targets](https://dequeuniversity.com/rules/axe/4.12/target-size).",
+      "score": 0,
+      "numericValue": null,
+      "numericUnit": null,
+      "displayValue": null,
+      "measurementClass": "relatively stable"
+    },
     "total-byte-weight": {
       "title": "Avoids enormous network payloads",
       "description": "Large network payloads cost users real money and are highly correlated with long load times. [Learn how to reduce payload sizes](https://developer.chrome.com/docs/lighthouse/performance/total-byte-weight/).",
       "score": 1,
-      "numericValue": 1060,
+      "numericValue": 1477,
       "numericUnit": "byte",
       "displayValue": "Total size was 1 KiB",
       "measurementClass": "relatively stable"
@@ -647,7 +674,7 @@
       "title": "Optimize DOM size",
       "description": "A large DOM can increase the duration of style calculations and layout reflows, impacting page responsiveness. A large DOM will also increase memory usage. [Learn how to avoid an excessive DOM size](https://developer.chrome.com/docs/performance/insights/dom-size).",
       "score": 1,
-      "numericValue": 9,
+      "numericValue": 19,
       "numericUnit": "element",
       "displayValue": null,
       "measurementClass": "relatively stable"
@@ -757,7 +784,7 @@
     "chromeVersion": "150.0.0.0",
     "nodeVersion": "24.14.0",
     "hostUserAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/150.0.0.0 Safari/537.36",
-    "benchmarkIndexMedian": 2702.5
+    "benchmarkIndexMedian": 2223.5
   },
   "configuration": {
     "formFactor": "mobile",
@@ -786,14 +813,13 @@
     "cacheState": "cold; storage reset enabled"
   },
   "rawResultPaths": [
-    "raw/127-0-0-1-64664-contact-run-01.json",
-    "raw/127-0-0-1-64664-contact-run-02.json",
-    "raw/127-0-0-1-64664-contact-run-03.json"
+    "raw/127-0-0-1-services-run-01.json",
+    "raw/127-0-0-1-services-run-02.json",
+    "raw/127-0-0-1-services-run-03.json"
   ],
   "variabilityNote": "Standardized simulated throttling improves comparability but does not make performance measurements deterministic. Use field data for real-user Core Web Vitals.",
   "runtimeWarnings": [
-    "Run 1 produced a valid LHR but Chrome temporary-profile cleanup reported: Lighthouse exited 1: Runtime error encountered: EPERM, Permission denied: \\\\?\\C:\\Users\\apnat\\Desktop\\softwares\\website-analysis-skill\\skills\\website-quality-auditor\\examples\\local-repository-audit\\audit-results\\.lighthouse-tmp\\lighthouse.25144914 '\\\\?\\C:\\Users\\apnat\\Desktop\\softwares\\website-analysis-skill\\skills\\website-quality-auditor\\examples\\local-repository-audit\\audit-results\\.lighthouse-tmp\\lighthouse.25144914'",
-    "Run 2 produced a valid LHR but Chrome temporary-profile cleanup reported: Lighthouse exited 1: Runtime error encountered: EPERM, Permission denied: \\\\?\\C:\\Users\\apnat\\Desktop\\softwares\\website-analysis-skill\\skills\\website-quality-auditor\\examples\\local-repository-audit\\audit-results\\.lighthouse-tmp\\lighthouse.23962567 '\\\\?\\C:\\Users\\apnat\\Desktop\\softwares\\website-analysis-skill\\skills\\website-quality-auditor\\examples\\local-repository-audit\\audit-results\\.lighthouse-tmp\\lighthouse.23962567'",
-    "Run 3 produced a valid LHR but Chrome temporary-profile cleanup reported: Lighthouse exited 1: Runtime error encountered: EPERM, Permission denied: \\\\?\\C:\\Users\\apnat\\Desktop\\softwares\\website-analysis-skill\\skills\\website-quality-auditor\\examples\\local-repository-audit\\audit-results\\.lighthouse-tmp\\lighthouse.37849690 '\\\\?\\C:\\Users\\apnat\\Desktop\\softwares\\website-analysis-skill\\skills\\website-quality-auditor\\examples\\local-repository-audit\\audit-results\\.lighthouse-tmp\\lighthouse.37849690'"
+    "Run 1 produced a valid LHR but Chrome temporary-profile cleanup reported: Lighthouse exited 1: Runtime error encountered: EPERM, Permission denied: \\\\?\\C:\\Users\\apnat\\Desktop\\softwares\\website-analysis-skill\\website-quality-auditor\\examples\\local-repository-audit\\audit-results\\.lighthouse-tmp\\lighthouse.12212108 '\\\\?\\C:\\Users\\apnat\\Desktop\\softwares\\website-analysis-skill\\website-quality-auditor\\examples\\local-repository-audit\\audit-results\\.lighthouse-tmp\\lighthouse.12212108'",
+    "Run 3 produced a valid LHR but Chrome temporary-profile cleanup reported: Lighthouse exited 1: Runtime error encountered: EPERM, Permission denied: \\\\?\\C:\\Users\\apnat\\Desktop\\softwares\\website-analysis-skill\\website-quality-auditor\\examples\\local-repository-audit\\audit-results\\.lighthouse-tmp\\lighthouse.70538382 '\\\\?\\C:\\Users\\apnat\\Desktop\\softwares\\website-analysis-skill\\website-quality-auditor\\examples\\local-repository-audit\\audit-results\\.lighthouse-tmp\\lighthouse.70538382'"
   ]
 }
