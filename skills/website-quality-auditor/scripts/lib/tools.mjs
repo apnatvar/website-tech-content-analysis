@@ -28,8 +28,10 @@ export function findChrome(environment = process.env) {
 }
 
 export function findLighthouse(skillRoot) {
+  const cliModule = path.join(skillRoot, 'node_modules', 'lighthouse', 'cli', 'index.js');
   const windowsBin = path.join(skillRoot, 'node_modules', '.bin', 'lighthouse.cmd');
   const unixBin = path.join(skillRoot, 'node_modules', '.bin', 'lighthouse');
+  if (existsSync(cliModule)) return cliModule;
   if (existsSync(windowsBin)) return windowsBin;
   if (existsSync(unixBin)) return unixBin;
   return null;
@@ -50,7 +52,9 @@ export function checkTools(skillRoot, options = {}) {
   const nodeMajor = Number(nodeVersion.split('.')[0]);
   const chromePath = findChrome(options.environment);
   const lighthousePath = findLighthouse(skillRoot);
-  const lighthouseVersion = lighthousePath ? runVersion(lighthousePath) : null;
+  const lighthouseVersion = lighthousePath
+    ? (lighthousePath.endsWith('.js') ? runVersion(process.execPath, [lighthousePath, '--version']) : runVersion(lighthousePath))
+    : null;
   const chromeVersion = detectChromeVersion(chromePath);
   const playwrightAvailable = existsSync(path.join(skillRoot, 'node_modules', 'playwright-core'))
     || existsSync(path.join(skillRoot, 'node_modules', 'playwright'));
