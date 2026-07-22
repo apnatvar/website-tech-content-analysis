@@ -101,7 +101,7 @@ export function mergeDuplicateFindings(findings) {
       affectedPages: pages,
       affectedPageCount: pages.length,
       evidence,
-      relatedFindingIds: [...new Set(group.flatMap((item) => [item.id, ...(item.relatedFindingIds ?? [])]))],
+      relatedFindingIds: [...new Set(group.flatMap((item) => [item.id, ...(item.relatedFindingIds ?? [])]))].filter((id) => id !== group[0].id),
     };
   });
 }
